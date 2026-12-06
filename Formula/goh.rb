@@ -2,28 +2,28 @@
 class Goh < Formula
   desc "Spec-driven terminal autocomplete: IDE-style suggestions in your existing shell"
   homepage "https://github.com/caophuoclong/goh"
-  version "2.6.4"
+  version "2.7.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/caophuoclong/goh/releases/download/v2.6.4/goh-2.6.4-aarch64-apple-darwin.tar.gz"
-      sha256 "28fc8a29c206b97d8a5a5bddc4b18c21f7126ac6c7a9500045843f74d3b150bf"
+      url "https://github.com/caophuoclong/goh/releases/download/v2.7.1/goh-2.7.1-aarch64-apple-darwin.tar.gz"
+      sha256 "68214b8b4c6585d933eda663f4ce2f9c5a4be577c9d8a9debde088cfa3cb3b0a"
     end
     on_intel do
-      url "https://github.com/caophuoclong/goh/releases/download/v2.6.4/goh-2.6.4-x86_64-apple-darwin.tar.gz"
-      sha256 "e76d5d791a08cb41692cbefd4fd800560a3bf7dbc7cc7a67b6e58e820cb7e640"
+      url "https://github.com/caophuoclong/goh/releases/download/v2.7.1/goh-2.7.1-x86_64-apple-darwin.tar.gz"
+      sha256 "17e436ffea7a6315a79ad0a252ad5659230a79f00c65093e50eb302923eb5ba4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/caophuoclong/goh/releases/download/v2.6.4/goh-2.6.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "624dd1c280503eaa6226e6391e0917d342d63d8536d165b6140a9486c08bffef"
+      url "https://github.com/caophuoclong/goh/releases/download/v2.7.1/goh-2.7.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "26f8a38756e6d0648d2bdcc7aca6635e97b13d34efeea5b839367a7c8769faf2"
     end
     on_intel do
-      url "https://github.com/caophuoclong/goh/releases/download/v2.6.4/goh-2.6.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "127405341bfc3bc7a48550faf90a64b005b38dd5de2ae62fdcd530778f82e5f1"
+      url "https://github.com/caophuoclong/goh/releases/download/v2.7.1/goh-2.7.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "720086ef21272c61d236f1479a1b5933e04ec2093d53e4a8a2d7bb49cac237ba"
     end
   end
 
